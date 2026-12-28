@@ -135,16 +135,6 @@ V.S.B Engineering College | *2022 - Present* | **CGPA: 7.6**
 
 </div>
 
----
-## 📄 Resume
-
-<div align="center">
-
-[![Download Resume](https://img.shields.io/badge/Download_Resume-4285F4?style=for-the-badge&logo=googledocs&logoColor=white)](https://github.com/Kapilan0803/Kapilan0803/raw/main/Kapilan-P-C-Resume.pdf)
-
-**View my complete professional profile and experience**
-
-</div>
 
 ---
 
